@@ -1,0 +1,28 @@
+.cards{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+}
+.nameTask {
+  width: 20rem;
+  height: 1rem;
+  padding: 8px;
+  margin: 1rem;
+  
+}
+.submit {
+  width: 10rem;
+  height: 2rem;
+  padding: 8px;
+  margin: 1rem;
+  background-color: white;
+  color: salmon;
+  border: solid 2px rgb(216, 107, 95);
+}
+
+.form{
+    padding-left: 3rem;
+
+}
+ 
